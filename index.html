@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ticket Dashboard</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        .ticket-card { cursor: pointer; transition: 0.3s; }
+        .ticket-card:hover { transform: translateY(-5px); box-shadow: 0 4px 8px rgba(0,0,0,0.1); }
+    </style>
+</head>
+<body class="bg-light">
+
+<div class="container mt-5">
+    <h1 class="text-center mb-4">Support Ticket System</h1>
+    
+    <div class="d-flex justify-content-end mb-3">
+        <a href="ticket.html?id=new" class="btn btn-primary">+ Create New Ticket</a>
+    </div>
+
+    <div id="ticket-container" class="row g-3">
+        </div>
+    
+    <div id="no-tickets-msg" class="text-center text-muted mt-5" style="display:none;">
+        <p>No tickets found. Please add one.</p>
+    </div>
+</div>
+
+<script src="script.js"></script>
+<script>
+    // Initialize Dashboard
+    document.addEventListener('DOMContentLoaded', () => {
+        renderDashboard();
+    });
+</script>
+</body>
+</html>
